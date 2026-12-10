@@ -1,1 +1,11 @@
-
+{
+  "version": "1.1.137",
+  "name": "Thung Lũng Sáp Màu v1.1.137",
+  "download_url": "https://github.com/truongliu75-sketch/Thunglung/releases/download/Thung/thung_lung_sap_mau.love",
+  "changelog": "Nâng cấp hệ thống tự động cập nhật từ GitHub: tự phát hiện bản mới khi vào game, tự tìm file .love trên R36S và hiển thị tiến trình tải trực tiếp theo phong cách màu sáp.",
+  "version_rules": {
+    "major": "Số đầu tiên (1): Phiên bản lớn, thay đổi lớn",
+    "minor": "Số thứ hai (1): Tạo thêm tính năng nhỏ",
+    "patch": "Số thứ ba (137): Sửa lỗi & tối ưu"
+  }
+}
