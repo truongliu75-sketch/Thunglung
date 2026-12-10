@@ -1,8 +1,8 @@
 {
-  "version": "1.3.138",
-  "name": "Thung Lũng Sáp Màu v1.2.137",
+  "version": "1.4.141",
+  "name": "Thung Lũng Sáp Màu",
   "download_url": "https://github.com/truongliu75-sketch/Thunglung/releases/download/Thung/thung_lung_sap_mau.love",
-  "changelog": "Nâng cấp hệ thống tự động cập nhật từ GitHub: tự phát hiện bản mới khi vào game, tự tìm file .love trên R36S và hiển thị tiến trình tải trực tiếp theo phong cách màu sáp.",
+  "changelog": "sửa triệt để lỗi sàn chồng tường trong nội thất và lỗi NPC tự dịch chuyển, tự ẩn hiện trên toàn bộ 19 NPC.",
   "version_rules": {
     "major": "Số đầu tiên (1): Phiên bản lớn, thay đổi lớn",
     "minor": "Số thứ hai (1): Tạo thêm tính năng nhỏ",
